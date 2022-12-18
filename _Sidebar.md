@@ -1,16 +1,26 @@
-# Data model
-## [Entity Relationship diagram](https://github.com/annpvk/BeeGargen/wiki/Entity-Relationship-diagram)
-## [Data retention policy](https://github.com/annpvk/BeeGargen/wiki/Data-retention-policy)
+### Data model
+* [Entity Relationship diagram](https://github.com/annpvk/BeeGargen/wiki/Entity-Relationship-diagram)
 
-# Resiliency model
+* [Data retention policy](https://github.com/annpvk/BeeGargen/wiki/Data-retention-policy)
 
-# Security model
+***
 
-# Deployment model 
+### Resiliency model
 
-# Analytics model
+***
 
-# Monitoring&alerting model
+### Security model
 
-## Monitoring
-## Аlerting
+***
+
+### Deployment model 
+
+***
+
+### Analytics model
+
+***
+
+### Monitoring&alerting model
+* Monitoring
+* Alerting
