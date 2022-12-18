@@ -15,6 +15,8 @@
 
 ### Deployment model 
 
+* [Infrastructure diagram](https://github.com/annpvk/BeeGargen/wiki/Infrastructure-diagram)
+
 ***
 
 ### Analytics model
