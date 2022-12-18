@@ -1,3 +1,5 @@
+### Diagram Description
+
 The Entiry Relationship diagram consists of three collections : User, Resource, Media.
 
 All of the relatationship between them is one to many.
@@ -10,6 +12,7 @@ A **resource** could contain a lot of **media**.
 ![ER diagram](https://github.com/annpvk/BeeGargen/blob/main/docs/ER_Heard.svg)
 
 ***
+### User collection
 
 **User collection** contains the user's personal data to which he granted access when logging in via Google.
 
@@ -27,6 +30,7 @@ googleId -  a unique user ID in the Google system.
 
 ***
 
+### Resource collection
 **Resource collection** contains the data about user’s downloaded resources : books, magazines, artices, etc.
 
 title – title of the resource;
@@ -38,6 +42,7 @@ image – URL link to the picture of the resource;
 userId – created by user ID.
 
 ***
+### Media collection
 
 **Media collection** contains data that is obtained in the process of scanning a photo and generating an audio file according to it. 
 
