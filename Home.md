@@ -8,6 +8,7 @@
 ***
 
 ### Resiliency model
+* [Resiliency model](https://github.com/annpvk/BeeGargen/blob/main/docs/Resiliency%20model%20(CDI%20%26%20RMA).pdf)
 
 ***
 
