@@ -1,0 +1,1 @@
+ⓒ Heard App Wiki
