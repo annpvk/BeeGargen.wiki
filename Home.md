@@ -1,5 +1,7 @@
 # Welcome to the Heard wiki!
 
+Heard - a single-page application with a mobile layout that allows users to upload a picture of the page from the book, read the generated text and listen to audio generated from pictures. Before first using user must sign up with Google.
+
 ### Data model
 * [Entity Relationship diagram](https://github.com/annpvk/BeeGargen/wiki/Entity-Relationship-diagram)
 
