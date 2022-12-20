@@ -14,7 +14,7 @@
 
 ### Security model
 
-*[App Security Model](https://github.com/annpvk/BeeGargen/wiki/Security-model)
+* [App Security Model](https://github.com/annpvk/BeeGargen/wiki/Security-model)
 
 ***
 
