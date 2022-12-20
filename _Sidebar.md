@@ -23,7 +23,7 @@
 
 ### Analytics model
 
-* [https://github.com/annpvk/BeeGargen/wiki/Analytics-model](Analytics model)
+* [Analytics model](https://github.com/annpvk/BeeGargen/wiki/Analytics-model)
 
 ***
 
