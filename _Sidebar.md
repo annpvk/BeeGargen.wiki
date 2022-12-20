@@ -23,8 +23,10 @@
 
 ### Analytics model
 
+* [https://github.com/annpvk/BeeGargen/wiki/Analytics-model](Analytics model)
+
 ***
 
 ### Monitoring&alerting model
-* Monitoring
-* Alerting
+
+* [Monitoring and Alerting](https://github.com/annpvk/BeeGargen/wiki/Monitoring-and-Alerting-model)
